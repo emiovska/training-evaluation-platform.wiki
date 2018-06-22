@@ -1,5 +1,5 @@
 #### Before you start working on a story
- - Give estimation - one day one story point
+ - Give estimation - one hour one story point
  - Analyze the problem and write description in the story 
  - Separate the story on tasks
 
